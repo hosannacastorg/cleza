@@ -8,9 +8,9 @@ const text = {
     chat: {
       placeholder: "Pose ta question sur la Bible ou la foi…",
       send: "Demander",
-      wait: "Kelza réfléchit…",
+      wait: "Cleza réfléchit…",
       examples: ["Comment apprendre à prier ?", "Explique-moi Jean 3.16", "Comment parler de Jésus à un ami ?"],
-      note: "Kelza peut se tromper : vérifie dans ta Bible. Version de test : n'écris ni noms ni confidences, car Google peut utiliser ces messages pour améliorer ses produits.",
+      note: "Cleza peut se tromper : vérifie dans ta Bible. Version de test : n'écris ni noms ni confidences, car Google peut utiliser ces messages pour améliorer ses produits.",
       errors: {
         nokey: "La clé de l'IA n'est pas encore configurée sur Vercel.",
         quota: "La limite gratuite est atteinte. Réessaie plus tard.",
@@ -25,9 +25,9 @@ const text = {
     chat: {
       placeholder: "Ask your question about the Bible or faith…",
       send: "Ask",
-      wait: "Kelza is thinking…",
+      wait: "Cleza is thinking…",
       examples: ["How can I learn to pray?", "Explain John 3:16", "How do I tell a friend about Jesus?"],
-      note: "Kelza can be wrong: check your Bible. Test version: do not write names or private matters, as Google may use these messages to improve its products.",
+      note: "Cleza can be wrong: check your Bible. Test version: do not write names or private matters, as Google may use these messages to improve its products.",
       errors: {
         nokey: "The AI key is not set up on Vercel yet.",
         quota: "The free limit has been reached. Try again later.",
@@ -47,7 +47,7 @@ export default async function Home({ params }) {
         <a href={t.other.href}>{t.other.label}</a>
       </nav>
       <header>
-        <h1>Kelza</h1>
+        <h1>Cleza</h1>
         <p className="motto">{t.motto}</p>
       </header>
       <Chat t={t.chat} />
